@@ -1,0 +1,743 @@
+{
+ "title": "AI, Semiconductor, Memory and Tech Portfolio: Seeking Alpha Quant Rating above 4.5",
+ "asof": "Dec 4, 2026 close (ratings read Dec 5, 2026)",
+ "quant_min": 4.5,
+ "history_days": 34,
+ "universe": [
+  "Top Technology Stocks screen (59 of 101 above 4.5)",
+  "Trending AI Stocks screen"
+ ],
+ "excluded": [
+  {
+   "ticker": "COHR",
+   "reason": "Quant 4.71 but below 4.5 on 23 of 34 sessions; D+ profitability"
+  }
+ ],
+ "extra_risks": [
+  "Broadcom reports Dec 9; Nvidia CEO testifies Dec 10; Micron reports Dec 17."
+ ],
+ "semis_weight": 52,
+ "stocks": [
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "theme": "AI compute",
+   "weight": 10,
+   "price": 138.81,
+   "market_cap": "3.35T",
+   "pe_ttm": "14.9",
+   "perf_6m": "-36.5%",
+   "quant": 4.98,
+   "sa_analysts": 3.7,
+   "wall_street": 4.33,
+   "grades": [
+    "A-",
+    "A+",
+    "A+",
+    "C-",
+    "B"
+   ],
+   "quant_rank": "14 of 4,292",
+   "industry_rank": "4 of 72 (Semis)",
+   "days_below_min": 6,
+   "why": "The core AI accelerator holding. Its earnings growth and profitability grades are top-tier, and its valuation grade has improved from D- six months ago to A- now.",
+   "highlights": [
+    "One author sees the stock at its lowest earnings multiple in about 10 years (under 10x), and says the market is pricing in more competitive damage than results justify.",
+    "Management is still guiding to about 75% revenue growth for FY2028 despite China restrictions. GPU rental pricing remains firm even as Google TPUs and Amazon Trainium add competition.",
+    "Risks named across recent articles: legal and congressional scrutiny, a delayed 10-Q filing, CEO testimony before a House committee on Dec 10, and a leadership shake-up.",
+    "The Quant rating briefly fell to Hold (about 3.5) from Nov 19 to Nov 27 before returning to Strong Buy."
+   ],
+   "articles": [
+    {
+     "title": "Nvidia: Biggest Mispricing In The Past 10 Years Should Excite Us",
+     "rating": "BUY",
+     "author": "JR Research",
+     "date": "Dec 5",
+     "id": 4975130
+    },
+    {
+     "title": "Nvidia: The Huang Handicap Is Now 9.2x",
+     "rating": "STRONG BUY",
+     "author": "Rick Orford",
+     "date": "Dec 4",
+     "id": 4974826
+    },
+    {
+     "title": "Nvidia: A U.S. Government Stake Could Be Next",
+     "rating": "BUY",
+     "author": "Uttam Dey",
+     "date": "Dec 3",
+     "id": 4974438
+    },
+    {
+     "title": "Nvidia: CEO Shake-Up Adds Risk, But Valuation And AI Opportunity Remain Compelling",
+     "rating": "BUY",
+     "author": "Star Investments",
+     "date": "Nov 30",
+     "id": 4973246
+    }
+   ]
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "theme": "AI compute",
+   "weight": 9,
+   "price": 451.14,
+   "market_cap": "747.2B",
+   "pe_ttm": "96.4",
+   "perf_6m": "-13.8%",
+   "quant": 4.99,
+   "sa_analysts": 3.86,
+   "wall_street": 4.66,
+   "grades": [
+    "C+",
+    "A",
+    "A+",
+    "A+",
+    "B-"
+   ],
+   "quant_rank": "5 of 4,292",
+   "industry_rank": "2 of 72 (Semis)",
+   "days_below_min": 0,
+   "why": "The second AI GPU and server-CPU supplier. Its Quant rating has stayed above 4.9 every day for the last 34 sessions.",
+   "highlights": [
+    "Q3 revenue rose 45%, with Data Center up 97%. Q4 guidance implies about 66% revenue growth.",
+    "One author puts it at about 14.7x 2029 earnings, with a forward PEG about 20% below the IT sector median.",
+    "HPE's $1.2B order for AMD's Helios rack shows AMD gaining as an alternative AI-rack supplier.",
+    "Risks: data-center regulation, tighter China export rules, and weak Client and Gaming demand. Its valuation grade is only C+."
+   ],
+   "articles": [
+    {
+     "title": "AMD Has Been Dead Money For Long Enough",
+     "rating": "BUY",
+     "author": "\u2014",
+     "date": "Dec 4",
+     "id": 4974978
+    },
+    {
+     "title": "AMD: New Era Starts Now",
+     "rating": "BUY",
+     "author": "Bill Maurer",
+     "date": "Dec 1",
+     "id": 4973342
+    },
+    {
+     "title": "AMD After The Selloff: A 26x P/E With A Server Business Set To Double",
+     "rating": "STRONG BUY",
+     "author": "Capital Minded",
+     "date": "Nov 24",
+     "id": 4971575
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "theme": "AI compute",
+   "weight": 8,
+   "price": 317.18,
+   "market_cap": "1.51T",
+   "pe_ttm": "40.5",
+   "perf_6m": "-24.3%",
+   "quant": 4.74,
+   "sa_analysts": 3.88,
+   "wall_street": 4.72,
+   "grades": [
+    "C+",
+    "A",
+    "A+",
+    "C",
+    "C"
+   ],
+   "quant_rank": "188 of 4,292",
+   "industry_rank": "16 of 72 (Semis)",
+   "days_below_min": 0,
+   "why": "Custom AI chips (ASICs) and AI networking. It has the highest Wall Street score in this list, and its Quant rating has stayed above 4.5 every day.",
+   "highlights": [
+    "Earnings for FQ4 2026 are due Dec 9, 2026, an event risk for this holding.",
+    "With questions growing about how long AI spending can be funded, authors are focusing on cash flow, stock-based compensation, inventory and restructuring costs.",
+    "Opinion is split: several earnings previews rate it Hold and call it fairly valued, while one upgrade to Buy argues that worries about Google cutting TPU orders are overdone.",
+    "One author warns that its role could shift from 'toll booth' toward financing its customers."
+   ],
+   "articles": [
+    {
+     "title": "Broadcom Q4 Earnings Preview: Back To Cash Flow Basics",
+     "rating": "HOLD",
+     "author": "Envision Research",
+     "date": "Dec 4",
+     "id": 4974890
+    },
+    {
+     "title": "Broadcom: The Risk Is The Shift From Toll Booth To Lender",
+     "rating": "HOLD",
+     "author": "Luca Socci",
+     "date": "Dec 4",
+     "id": 4974685
+    },
+    {
+     "title": "Broadcom Q4 Preview: Ignore Google's TPU Cut Noise (Rating Upgrade)",
+     "rating": "BUY",
+     "author": "Dustin Quasney",
+     "date": "Dec 3",
+     "id": 4974492
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "theme": "AI compute",
+   "weight": 4,
+   "price": 151.91,
+   "market_cap": "133.4B",
+   "pe_ttm": "95.1",
+   "perf_6m": "-52.0%",
+   "quant": 4.91,
+   "sa_analysts": 3.76,
+   "wall_street": 4.54,
+   "grades": [
+    "C",
+    "A",
+    "A-",
+    "A-",
+    "B"
+   ],
+   "quant_rank": "61 of 4,292",
+   "industry_rank": "6 of 72 (Semis)",
+   "days_below_min": 17,
+   "why": "Custom silicon and electro-optics for AI data centers. It has a smaller weight because its Quant rating was below 4.5 on half of the last 34 sessions.",
+   "highlights": [
+    "One author upgraded it to Buy after strong fiscal Q3 results and an outlook showing growth speeding up.",
+    "The beat was thin (under 1% on earnings, 0.3% on revenue), which helps explain why the stock barely moved.",
+    "Its Lumentum deal is debated: one author flags a cash-flow hurdle, while another sees about 16x earnings with a $3.2B open question.",
+    "It is down about 52% over six months, and its valuation grade is C, up from F."
+   ],
+   "articles": [
+    {
+     "title": "Marvell: Growth Is Ramping Up, The Story Is Getting Better (Rating Upgrade)",
+     "rating": "BUY",
+     "author": "Jonathan Weber",
+     "date": "Dec 3",
+     "id": 4974459
+    },
+    {
+     "title": "Marvell: The Hidden Cash Flow Hurdle Behind The Lumentum Deal",
+     "rating": "HOLD",
+     "author": "Delta Analyst",
+     "date": "Dec 3",
+     "id": 4974388
+    },
+    {
+     "title": "Marvell After The Lumentum Scare: A 16x P/E With A $3.2B Question",
+     "rating": "BUY",
+     "author": "Capital Minded",
+     "date": "Dec 2",
+     "id": 4974068
+    }
+   ]
+  },
+  {
+   "ticker": "ALAB",
+   "name": "Astera Labs",
+   "theme": "AI compute",
+   "weight": 3,
+   "price": 201.43,
+   "market_cap": "35.2B",
+   "pe_ttm": "79.5",
+   "perf_6m": "-43.7%",
+   "quant": 4.78,
+   "sa_analysts": 3.76,
+   "wall_street": 4.2,
+   "grades": [
+    "C-",
+    "A+",
+    "A-",
+    "A-",
+    "B+"
+   ],
+   "quant_rank": "155 of 4,292",
+   "industry_rank": "13 of 72 (Semis)",
+   "days_below_min": 18,
+   "why": "Connectivity chips for AI servers (PCIe/CXL switches and retimers). It is the smallest position because of high volatility, an unstable Quant rating and reliance on a few customers.",
+   "highlights": [
+    "Scorpio is its largest product family. Repeat orders from new cloud operators are the key test.",
+    "One author's forecast: about $3B revenue in 2027 at a 44% adjusted operating margin, rising to about $4.5B in 2028.",
+    "December's investor conference and Q1 2027 Orion deliveries are near-term milestones; missing them would weigh on forecasts.",
+    "Its Quant rating was below 4.5 on 18 of the last 34 sessions."
+   ],
+   "articles": [
+    {
+     "title": "Astera Labs Needs A Second Major Scorpio Rollout",
+     "rating": "BUY",
+     "author": "Quicksilver Analytics",
+     "date": "Nov 25",
+     "id": 4971717
+    },
+    {
+     "title": "Astera Labs Is Increasing Their Revenue Per Accelerator (Rating Upgrade)",
+     "rating": "BUY",
+     "author": "Eric Sprague",
+     "date": "Nov 9",
+     "id": 4965106
+    }
+   ]
+  },
+  {
+   "ticker": "TSM",
+   "name": "Taiwan Semiconductor (TSMC)",
+   "theme": "Foundry",
+   "weight": 9,
+   "price": 358.41,
+   "market_cap": "1.77T",
+   "pe_ttm": "22.4",
+   "perf_6m": "-19.4%",
+   "quant": 4.91,
+   "sa_analysts": 4.2,
+   "wall_street": 4.61,
+   "grades": [
+    "C+",
+    "A-",
+    "A+",
+    "B-",
+    "C+"
+   ],
+   "quant_rank": "64 of 4,292",
+   "industry_rank": "8 of 72 (Semis)",
+   "days_below_min": 0,
+   "why": "Makes chips for almost every company in this list. Seeking Alpha authors rate it more highly than any other stock here (4.20), and its Quant rating has stayed above 4.8 every day.",
+   "highlights": [
+    "Revenue growth is expected to rise from 51% in Q3 to about 66% in Q4 FY2026.",
+    "Free-cash-flow margin is above 30% despite heavy capex, and it holds about NT$3 trillion in net cash.",
+    "At about 21x forward earnings, one author argues some AI slowdown is already priced in; others point to margin upside as 2nm production scales.",
+    "Main risks are geopolitics around Taiwan and the gross-margin cost of building overseas fabs."
+   ],
+   "articles": [
+    {
+     "title": "TSMC: Healthy Balance Sheet, 30%+ FCF Margin, And 20x P/E Make It A Buy",
+     "rating": "BUY",
+     "author": "\u2014",
+     "date": "Dec 4",
+     "id": 4974742
+    },
+    {
+     "title": "TSMC: Starting To Look Like A Buy Again (Rating Upgrade)",
+     "rating": "BUY",
+     "author": "A.J. Button",
+     "date": "Nov 27",
+     "id": 4972639
+    },
+    {
+     "title": "TSMC: What A Textbook Growth Stock Should Look Like",
+     "rating": "STRONG BUY",
+     "author": "Data Maverick",
+     "date": "Nov 24",
+     "id": 4971664
+    }
+   ]
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "theme": "Memory & storage",
+   "weight": 9,
+   "price": 727.08,
+   "market_cap": "825.2B",
+   "pe_ttm": "9.8",
+   "perf_6m": "-27.0%",
+   "quant": 4.99,
+   "sa_analysts": 3.95,
+   "wall_street": 4.67,
+   "grades": [
+    "A+",
+    "A+",
+    "A+",
+    "A+",
+    "B-"
+   ],
+   "quant_rank": "2 of 4,292",
+   "industry_rank": "1 of 72 (Semis)",
+   "days_below_min": 0,
+   "why": "The largest memory holding, supplying DRAM and HBM for AI. It is ranked #2 of 4,292 stocks by Quant and has A+ in four of the five factor grades.",
+   "highlights": [
+    "Earnings are due Dec 17. One author cites about 4.1x FY2027 earnings and a free-cash-flow yield of about 17%.",
+    "About $150B in customer commitments and pricing bands support margins, but new industry capacity could pressure profitability from 2029.",
+    "Not everyone is bullish: one Dec 2 article rates it Sell in the short term, citing negative AI sentiment, broken chart support and no exclusive HBM position.",
+    "Memory is a cyclical business, and Micron is already an Alpha Picks holding (its Nov 2026 pick is down about 15%)."
+   ],
+   "articles": [
+    {
+     "title": "Micron: A 17% Cash Flow Yield, With Earnings Up Next",
+     "rating": "BUY",
+     "author": "TQP Research",
+     "date": "Dec 3",
+     "id": 4974616
+    },
+    {
+     "title": "Micron: A P/E Of 4x And Strong Guidance Make It A Strong Buy",
+     "rating": "STRONG BUY",
+     "author": "Akim Guerreiro",
+     "date": "Dec 2",
+     "id": 4974148
+    },
+    {
+     "title": "Why I Would Not Buy Micron Right Now",
+     "rating": "SELL",
+     "author": "Naoto Sakakibara",
+     "date": "Dec 2",
+     "id": 4973965
+    }
+   ]
+  },
+  {
+   "ticker": "SNDK",
+   "name": "Sandisk",
+   "theme": "Memory & storage",
+   "weight": 5,
+   "price": 102.46,
+   "market_cap": "116.6B",
+   "pe_ttm": "6.6",
+   "perf_6m": "-53.4%",
+   "quant": 4.97,
+   "sa_analysts": 3.79,
+   "wall_street": 4.52,
+   "grades": [
+    "A+",
+    "A+",
+    "A+",
+    "A",
+    "B-"
+   ],
+   "quant_rank": "17 of 4,292",
+   "industry_rank": "2 of 30 (Hardware)",
+   "days_below_min": 0,
+   "why": "NAND flash for AI inference storage. It has the best valuation grade in this list (A+), but it is very volatile, so it gets a medium weight.",
+   "highlights": [
+    "The share price has roughly halved in six months as investors worry about a NAND downturn in 2027, even though results have held up.",
+    "Long-term purchase agreements under its new business model are meant to reduce the usual memory boom-and-bust.",
+    "Authors point to Amazon, Nvidia and Marvell developments as signs that flash storage is becoming critical for AI agents and inference.",
+    "It was a 2026 Alpha Picks pick (Jun 1) and is down about 53% since. Most recent authors are bullish, rating it Buy or Strong Buy."
+   ],
+   "articles": [
+    {
+     "title": "Sandisk: A $94 Billion AI Reckoning Is Coming",
+     "rating": "BUY",
+     "author": "Summit Research",
+     "date": "Dec 3",
+     "id": 4974486
+    },
+    {
+     "title": "Sandisk: Even A NAND Apocalypse Doesn't Justify This Price",
+     "rating": "STRONG BUY",
+     "author": "James Foord",
+     "date": "Dec 2",
+     "id": 4974123
+    },
+    {
+     "title": "Sandisk: The 50% Drop Is Disconnected From Fundamentals (Rating Upgrade)",
+     "rating": "BUY",
+     "author": "Cain Lee",
+     "date": "Nov 30",
+     "id": 4972957
+    }
+   ]
+  },
+  {
+   "ticker": "WDC",
+   "name": "Western Digital",
+   "theme": "Memory & storage",
+   "weight": 6,
+   "price": 315.64,
+   "market_cap": "118.2B",
+   "pe_ttm": "12.3",
+   "perf_6m": "-45.2%",
+   "quant": 4.88,
+   "sa_analysts": 3.84,
+   "wall_street": 4.5,
+   "grades": [
+    "A",
+    "A",
+    "A+",
+    "B+",
+    "B"
+   ],
+   "quant_rank": "82 of 4,292",
+   "industry_rank": "6 of 30 (Hardware)",
+   "days_below_min": 4,
+   "why": "Hard drives for AI data storage. Its valuation grade has improved from F six months ago to A now.",
+   "highlights": [
+    "Tight hard-drive supply supports pricing, and new drives of up to 40TB could speed up revenue growth.",
+    "Incremental gross margin was above 80% in Q1 FY2027, leaving room for overall margins to rise.",
+    "Most revenue comes from cloud customers, so slower spending by hyperscalers is the main risk.",
+    "It trades at about 10x forward earnings, about 18% below its long-term median."
+   ],
+   "articles": [
+    {
+     "title": "Western Digital: Why The Market Doesn't Like It Despite A Strong Growth Outlook",
+     "rating": "HOLD",
+     "author": "Hunting Alphas",
+     "date": "Nov 30",
+     "id": 4973264
+    },
+    {
+     "title": "Western Digital: A Pile Of Spinning Disks Is The AI Trade I Want To Be In",
+     "rating": "STRONG BUY",
+     "author": "Ryan Canady",
+     "date": "Nov 11",
+     "id": 4966382
+    }
+   ]
+  },
+  {
+   "ticker": "STX",
+   "name": "Seagate Technology",
+   "theme": "Memory & storage",
+   "weight": 5,
+   "price": 543.12,
+   "market_cap": "124.7B",
+   "pe_ttm": "28.5",
+   "perf_6m": "-41.4%",
+   "quant": 4.89,
+   "sa_analysts": 3.5,
+   "wall_street": 4.5,
+   "grades": [
+    "A",
+    "A+",
+    "A+",
+    "A-",
+    "B-"
+   ],
+   "quant_rank": "79 of 4,292",
+   "industry_rank": "5 of 30 (Hardware)",
+   "days_below_min": 12,
+   "why": "The other major hard-drive maker. Its weight is below WDC's because its Quant rating was below 4.5 on 12 of the last 34 sessions and recent authors have downgraded it to Hold.",
+   "highlights": [
+    "Most of its nearline drive capacity is already allocated through 2028, which gives good visibility on shipments.",
+    "Rising component costs slowed its cost cuts, so further margin gains depend on pricing.",
+    "Toshiba adding capacity could bring the hard-drive market close to balance by 2028, so authors see the upswing as time-limited.",
+    "It trades at about 11x forward earnings, about 15% below its peer average. Its SA author score (3.50) is the lowest in this list."
+   ],
+   "articles": [
+    {
+     "title": "Seagate Is Much Cheaper But The Upcycle Has A Timeline Now (Rating Downgrade)",
+     "rating": "HOLD",
+     "author": "Hunting Alphas",
+     "date": "Dec 1",
+     "id": 4973368
+    },
+    {
+     "title": "Seagate's Solid Performance Is Stonewalled By Pending Price Negotiations (Rating Downgrade)",
+     "rating": "HOLD",
+     "author": "Quicksilver Analytics",
+     "date": "Nov 21",
+     "id": 4970786
+    }
+   ]
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "theme": "AI servers",
+   "weight": 9,
+   "price": 355.17,
+   "market_cap": "225.8B",
+   "pe_ttm": "15.0",
+   "perf_6m": "-15.9%",
+   "quant": 4.99,
+   "sa_analysts": 3.77,
+   "wall_street": 4.13,
+   "grades": [
+    "B+",
+    "A",
+    "A+",
+    "A+",
+    "B"
+   ],
+   "quant_rank": "3 of 4,292",
+   "industry_rank": "1 of 30 (Hardware)",
+   "days_below_min": 3,
+   "why": "The leading AI-server builder, ranked #3 overall by Quant. It sells to 'neocloud' AI data-center operators and large enterprises.",
+   "highlights": [
+    "Server and networking revenue grew about 202% year to date through Q3 FY2027. One author models about 79% average annual growth over the next three years.",
+    "Nvidia's Vera Rubin platform, higher memory prices and companies deploying AI support both server prices and shipment volumes.",
+    "Competing Vera Rubin servers from other makers could erode Dell's lead. One author calls it fairly valued because peak margins may not last.",
+    "Its valuation grade has improved from F six months ago to B+."
+   ],
+   "articles": [
+    {
+     "title": "Dell: Strong Server Growth Outlook Ahead Supported By Neocloud And Enterprise Demand",
+     "rating": "STRONG BUY",
+     "author": "Khaveen Investments",
+     "date": "Dec 2",
+     "id": 4973802
+    },
+    {
+     "title": "Dell: The Market Prices The AI Revenue Boom, But Not Peak Margins",
+     "rating": "HOLD",
+     "author": "Delta Analyst",
+     "date": "Nov 27",
+     "id": 4972512
+    }
+   ]
+  },
+  {
+   "ticker": "HPE",
+   "name": "Hewlett Packard Enterprise",
+   "theme": "AI servers",
+   "weight": 7,
+   "price": 46.22,
+   "market_cap": "60.8B",
+   "pe_ttm": "15.1",
+   "perf_6m": "-13.9%",
+   "quant": 4.96,
+   "sa_analysts": 4.08,
+   "wall_street": 4.04,
+   "grades": [
+    "A-",
+    "B+",
+    "A",
+    "A",
+    "A-"
+   ],
+   "quant_rank": "23 of 4,292",
+   "industry_rank": "3 of 30 (Hardware)",
+   "days_below_min": 0,
+   "why": "AI servers and networking. It has the most balanced factor grades in this list, and its Quant rating has stayed above 4.9 every day.",
+   "highlights": [
+    "AI server shipments, including a $1.2B AMD Helios order and Oracle networking deployments, support guidance of about 31% revenue growth in FY2027.",
+    "About 54% of FY2027 revenue is expected in the second half, so delays from scarce memory and components are a key risk.",
+    "Opinion is split: one author calls it a steal at about 8.7x earnings, one rates it Hold at about 9x, and one rates it Sell over a $30B liability footnote.",
+    "It is already an Alpha Picks holding (picked Dec 1, 2026)."
+   ],
+   "articles": [
+    {
+     "title": "Hewlett Packard: A Healthy Growth Outlook But The Stock Is Fairly Priced (Rating Downgrade)",
+     "rating": "HOLD",
+     "author": "Hunting Alphas",
+     "date": "Dec 2",
+     "id": 4974065
+    },
+    {
+     "title": "Hewlett Packard Enterprise: Looks Cheap Until You Read The $30 Billion Footnote",
+     "rating": "SELL",
+     "author": "Quicksilver Analytics",
+     "date": "Dec 2",
+     "id": 4973856
+    },
+    {
+     "title": "Why I'll Take Hewlett Packard Enterprise Over Dell",
+     "rating": "STRONG BUY",
+     "author": "APAC Research",
+     "date": "Nov 4",
+     "id": 4962051
+    }
+   ]
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon.com",
+   "theme": "Cloud & AI software",
+   "weight": 11,
+   "price": 254.52,
+   "market_cap": "\u2014",
+   "pe_ttm": "\u2014",
+   "perf_6m": "\u2014",
+   "quant": 4.88,
+   "sa_analysts": 4.18,
+   "wall_street": 4.67,
+   "grades": [
+    "D",
+    "A",
+    "A+",
+    "B+",
+    "C"
+   ],
+   "quant_rank": "86 of 4,292",
+   "industry_rank": "1 of 28 (Broadline Retail)",
+   "days_below_min": 0,
+   "why": "AWS and its in-house Trainium chips make it a large, diversified way to own AI. It is the largest weight because it is the least volatile stock here and its Quant rating is steady.",
+   "highlights": [
+    "AWS revenue grew about 39% in Q3, and its backlog supports growth through FY2027.",
+    "Heavy AI spending, negative free cash flow and rising interest costs are weighing on near-term earnings.",
+    "Authors are split on market share: one notes AWS losing share despite 39% growth, while others expect AI spending to dip and then grow strongly again.",
+    "Its valuation grade is D, the weakest point in its factor grades."
+   ],
+   "articles": [
+    {
+     "title": "Amazon: Strong AWS Momentum Could Drive A FY27 Rebound",
+     "rating": "BUY",
+     "author": "Research Wise",
+     "date": "Dec 4",
+     "id": 4974813
+    },
+    {
+     "title": "Amazon's AI Spending May Slow, Then Grow Strongly Again (Rating Upgrade)",
+     "rating": "STRONG BUY",
+     "author": "Oliver Rodzianko",
+     "date": "Dec 2",
+     "id": 4973814
+    },
+    {
+     "title": "Amazon's AWS Is Growing At 39% YoY, But It Is Losing Market Share (Rating Downgrade)",
+     "rating": "HOLD",
+     "author": "Hunting Alphas",
+     "date": "Dec 1",
+     "id": 4973675
+    }
+   ]
+  },
+  {
+   "ticker": "ZETA",
+   "name": "Zeta Global",
+   "theme": "Cloud & AI software",
+   "weight": 5,
+   "price": 35.54,
+   "market_cap": "9.1B",
+   "pe_ttm": "225.6",
+   "perf_6m": "+53.5%",
+   "quant": 4.93,
+   "sa_analysts": 4.0,
+   "wall_street": 4.6,
+   "grades": [
+    "C-",
+    "A-",
+    "B-",
+    "A+",
+    "A"
+   ],
+   "quant_rank": "45 of 4,292",
+   "industry_rank": "2 of 167 (App Software)",
+   "days_below_min": 1,
+   "why": "AI-driven marketing software. It is the only stock in this list that is up over six months, which adds some balance to the hardware-heavy holdings.",
+   "highlights": [
+    "It has beaten estimates and raised guidance for 21 quarters in a row.",
+    "It has already hit two of its 2028 targets, and authors expect management to set new long-term goals.",
+    "AthenaOS is due for general release in Q1 2027 and will rebrand the platform.",
+    "It trades at about 226x trailing earnings, though authors say it is still cheaper than peers on forward measures."
+   ],
+   "articles": [
+    {
+     "title": "Zeta Global: Way Ahead Of Schedule",
+     "rating": "BUY",
+     "author": "Riyado Sofian",
+     "date": "Nov 14",
+     "id": 4968337
+    },
+    {
+     "title": "Zeta Q3: Just Let Your Winners Run",
+     "rating": "BUY",
+     "author": "Amrita Roy",
+     "date": "Nov 12",
+     "id": 4967399
+    },
+    {
+     "title": "Zeta: The Palantir Playbook Enters Phase Two",
+     "rating": "BUY",
+     "author": "James Foord",
+     "date": "Nov 11",
+     "id": 4966773
+    }
+   ]
+  }
+ ]
+}

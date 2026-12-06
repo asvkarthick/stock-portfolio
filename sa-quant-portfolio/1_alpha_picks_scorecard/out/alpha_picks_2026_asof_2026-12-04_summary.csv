@@ -1,0 +1,34 @@
+metric,value
+picks,23
+in_profit,5
+in_loss,18
+win_rate_pct,21.7
+mean_return_pct,-24.58
+median_return_pct,-20.8
+std_return_pct,23.09
+best,GM +4.55%
+worst,ICHR -75.37%
+avg_gain_of_winners_pct,2.61
+avg_loss_of_losers_pct,-32.14
+corr_return_vs_days_held,-0.13
+QQQ_same_period_mean_pct,-2.44
+mean_excess_vs_QQQ_pct,-22.14
+beat_QQQ_count,4
+ttest_p_excess_vs_QQQ,8.98e-05
+wilcoxon_p_excess_vs_QQQ,0.000107
+SMH_same_period_mean_pct,-10.06
+mean_excess_vs_SMH_pct,-14.52
+beat_SMH_count,6
+ttest_p_excess_vs_SMH,0.00769
+wilcoxon_p_excess_vs_SMH,0.0123
+VOO_same_period_mean_pct,0.58
+mean_excess_vs_VOO_pct,-25.16
+beat_VOO_count,4
+ttest_p_excess_vs_VOO,3.01e-05
+wilcoxon_p_excess_vs_VOO,3.27e-05
+binom_p_beat_VOO_gt_50pct,0.9998
+alpha_picks_portfolio_ytd_pct,1.33
+sp500_ytd_pct_per_seeking_alpha,6.76
+QQQ_ytd_pct,6.89
+SMH_ytd_pct,22.4
+VOO_ytd_pct,7.66

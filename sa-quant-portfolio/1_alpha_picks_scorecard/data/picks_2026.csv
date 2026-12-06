@@ -1,0 +1,24 @@
+ticker,company,sector,rating,pick_date,close_date,sa_return_pct,status
+HPE,Hewlett Packard Enterprise Company,Information Technology,STRONG BUY,2026-12-01,,-0.15,Open
+OSCR,"Oscar Health, Inc.",Financials,STRONG BUY,2026-11-16,,-16.86,Open
+MU,"Micron Technology, Inc.",Information Technology,STRONG BUY,2026-11-02,,-14.86,Open
+MPC,Marathon Petroleum Corporation,Energy,STRONG BUY,2026-10-15,,-20.89,Open
+AMZN,"Amazon.com, Inc.",Consumer Discretionary,STRONG BUY,2026-10-01,,2.51,Open
+INTC,Intel Corporation,Information Technology,HOLD,2026-09-15,,-40.46,Open
+PBF,PBF Energy Inc.,Energy,STRONG BUY,2026-09-01,,-17.16,Open
+BAC,Bank of America Corporation,Financials,HOLD,2026-08-17,,-27.40,Open
+CNC,Centene Corporation,Health Care,STRONG BUY,2026-08-03,,3.60,Open
+BTSG,"BrightSpring Health Services, Inc.",Health Care,STRONG BUY,2026-07-15,,1.94,Open
+ICHR,"Ichor Holdings, Ltd.",Information Technology,BUY,2026-07-01,,-75.37,Open
+SNEX,StoneX Group Inc.,Financials,SELL,2026-06-15,2026-11-25,-59.50,Closed
+SNDK,Sandisk Corporation,Information Technology,STRONG BUY,2026-06-01,,-53.23,Open
+MXL,"MaxLinear, Inc.",Information Technology,STRONG BUY,2026-05-15,,-48.88,Open
+CRDO,Credo Technology Group Holding Ltd,Information Technology,HOLD,2026-05-01,,-43.20,Open
+NEXA,Nexa Resources S.A.,Materials,BUY,2026-04-15,,-20.80,Open
+CSTM,Constellium SE,Materials,BUY,2026-04-01,,-22.39,Open
+LITE,Lumentum Holdings Inc.,Information Technology,HOLD,2026-03-16,,-10.47,Open
+FN,Fabrinet,Information Technology,HOLD,2026-03-02,,-43.24,Open
+GM,General Motors Company,Consumer Discretionary,BUY,2026-02-17,,4.55,Open
+DY,"Dycom Industries, Inc.",Industrials,HOLD,2026-02-02,,-50.71,Open
+NEM,Newmont Corporation,Materials,BUY,2026-01-15,,0.47,Open
+B,Barrick Mining Corporation,Materials,BUY,2026-01-02,,-12.88,Open
